@@ -1,18 +1,13 @@
-package EvenorOdd;
-import java.util.Scanner;
+package EvenOrOdd;
 
-public class EvenOrOdd {
-    public static void main(String args[]){
-        Scanner sc= new Scanner (System.in);
-        System.out.println("Enter an integer");
-        int num=sc.nextInt();
-
-        if(num%2==0){
-            System.out.println(num+ " is even ");
+public class EvenOrodd {
+        public static void main(String[] args) {
+            for (int i = 1; i <= 10; i++) {
+                if (i % 2 == 0) {
+                    System.out.println(i + " is Even");
+                } else {
+                    System.out.println(i + " is Odd");
+                }
+            }
         }
-        else{
-            System.out.println(num+ " 45is odd ");
-        }
-        sc.close();
     }
-}
